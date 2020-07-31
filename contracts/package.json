@@ -28,7 +28,7 @@
     "zksync": "link:../js/zksync.js"
   },
   "scripts": {
-    "build": "waffle .waffle.json",
+    "build": "node init && waffle .waffle.json",
     "test": "yarn build && f mocha -r ts-node/register test/**/*.ts",
     "itest": "yarn build && mocha -r ts-node/register test/unit_tests/**/*.js test/fails_tests.ts",
     "unit-test": "yarn build && mocha -r ts-node/register test/unit_tests/**/*",

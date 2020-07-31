@@ -4,7 +4,6 @@
 *.ntvs*
 *.njsproj
 *.sln
-.vscode
 .DS_Store
 *.bak
 node_modules
@@ -44,3 +43,4 @@ loadtest_accounts_*
 reddit_accounts_*
 
 go_to_env.sh
+config.bat
