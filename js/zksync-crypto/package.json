@@ -14,7 +14,7 @@
     "build/*"
   ],
   "scripts": {
-    "build": "./build-package.sh",
+    "build": "node init && ./build-package.sh",
     "test": "f cargo test"
   },
   "dependencies": {

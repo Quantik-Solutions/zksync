@@ -4,14 +4,13 @@
 *.ntvs*
 *.njsproj
 *.sln
-.vscode
 .DS_Store
 *.bak
 node_modules
 yarn-error.log
 *.log
 target
-a.out 
+a.out
 .gitconfig
 
 zksync_pk.key
@@ -45,3 +44,6 @@ loadtest_accounts_*
 go_to_env.sh
 
 **/.npmrc
+
+numio.pem
+config.bat

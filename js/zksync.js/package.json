@@ -41,7 +41,7 @@
     "lint:ts-fix": "tslint -c tslint.json --fix {examples,test,src}/**/*.ts",
     "test": "mocha -r ts-node/register tests/**/*.test.ts",
     "fmt": "prettier --tab-width 4 --print-width 120 --parser typescript --write \"{src,tests,examples}/*.ts\"",
-    "build": "npx tsc",
+    "build": "node init && npx tsc",
     "watch": "tsc --watch",
     "prepublish": "yarn build && rollup -c"
   }
