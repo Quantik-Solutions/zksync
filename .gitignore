@@ -4,7 +4,6 @@
 *.ntvs*
 *.njsproj
 *.sln
-.vscode
 .DS_Store
 *.bak
 node_modules
@@ -51,3 +50,4 @@ core/lib/storage/.env
 sdk/zksync-java/Makefile
 
 sdk/zksync.js/.npmrc
+config.bat
